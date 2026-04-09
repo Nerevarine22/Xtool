@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.npm-cache/
+vite-run.out.log
+vite-run.err.log
+.dev-server.out.log
+.dev-server.err.log
+.server.out.log
+.server.err.log
